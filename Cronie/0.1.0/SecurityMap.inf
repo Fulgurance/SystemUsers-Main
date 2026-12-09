@@ -1,53 +1,32 @@
-DEFAULT_CONFIGURATION
-    FILE_USER
-        root
-    FILE_GROUP
-        root
-    FILE_MODE
-        0644
-    DIRECTORY_USER
-        root
-    DIRECTORY_GROUP
-        root
-    DIRECTORY_MODE
-        0755
-    CAPABILITIES
-    ACL
-    SELINUX
-        LABEL
-            policy
+DEFAULTCONFIGURATION
+    fileUser:       root
+    fileGroup:      root
+    fileMode:       0644
+    directoryUser:  root
+    directoryGroup: root
+    directoryMode:  0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
 DESCRIPTORS
-    ENTRY
-        TARGET
-            /var/spool/cron
-        TYPE
-            directory
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0700
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /var/spool/cron
+    type:         directory
+    user:         root
+    group:        root
+    mode:         0700
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /usr/bin/crontab
-        TYPE
-            file
-        USER
-            root
-        GROUP
-            root
-        MODE
-            4755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /usr/bin/crontab
+    type:         file
+    user:         root
+    group:        root
+    mode:         4755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
