@@ -1,0 +1,36 @@
+DEFAULT_CONFIGURATION
+    FILE_USER
+        root
+    FILE_GROUP
+        root
+    FILE_MODE
+        0644
+    DIRECTORY_USER
+        root
+    DIRECTORY_GROUP
+        root
+    DIRECTORY_MODE
+        0755
+    CAPABILITIES
+    ACL
+    SELINUX
+        LABEL
+            policy
+
+DESCRIPTORS
+    ENTRY
+        TARGET
+            /usr/lib/dhcpcd/dhcpcd-run-hooks
+        TYPE
+            file
+        USER
+            root
+        GROUP
+            root
+        MODE
+            0755
+        CAPABILITIES
+        ACL
+        SELINUX
+            LABEL
+                policy
