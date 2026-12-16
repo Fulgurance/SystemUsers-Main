@@ -3,13 +3,14 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runUserAddCommand("-u123 -g123 -M ntp")
+        addUser(name: "ntp",
+                uid: 123,
+                group: 123,
+                createHome: false)
     end
 
     def uninstall
-        super
-
-        runUserDelCommand("-frZ ntp")
+        deleteUser(name: "ntp")
     end
 
 end

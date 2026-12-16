@@ -3,17 +3,16 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runUserAddCommand(  "-c \'dhcpcd PrivSep\'  \
-                            -d /var/lib/dhcpcd      \
-                            -g dhcpcd               \
-                            -s /bin/false           \
-                            -u 52 dhcpcd")
+        addUser(name: "dhcpcd",
+                uid: 52,
+                group: "dhcpcd",
+                comment: "dhcpcd PrivSep",
+                homeDirectory: "/var/lib/dhcpcd",
+                shell: "/bin/false")
     end
 
     def uninstall
-        super
-
-        runUserDelCommand("-frZ dhcpcd")
+        deleteUser(name: "dhcpcd")
     end
 
 end

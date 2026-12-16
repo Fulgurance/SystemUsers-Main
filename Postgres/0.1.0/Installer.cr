@@ -3,13 +3,15 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runUserAddCommand("-c \"PostgreSQL Server\" -g postgres -d /srv/pgsql/data -u 41 postgres")
+        addUser(name: "postgres",
+                uid: 41,
+                group: "postgres",
+                comment: "PostgreSQL Server",
+                homeDirectory: "/srv/pgsql/data")
     end
 
     def uninstall
-        super
-
-        runUserDelCommand("-frZ postgres")
+        deleteUser(name: "postgres")
     end
 
 end

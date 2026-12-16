@@ -3,13 +3,16 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runUserAddCommand("-u219 -g219 -m -d /var/lib/sddm -G video sddm")
+        addUser(name: "sddm",
+                uid: 219,
+                group: 219,
+                supplementaryGroups: ["video"],
+                homeDirectory: "/var/lib/sddm",
+                createHome: true)
     end
 
     def uninstall
-        super
-
-        runUserDelCommand("-frZ sddm")
+        deleteUser(name: "sddm")
     end
 
 end

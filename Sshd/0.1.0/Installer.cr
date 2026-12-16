@@ -3,13 +3,16 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runUserAddCommand("-c 'sshd PrivSep' -d /var/lib/sshd -g sshd -s /bin/false -u 50 sshd")
+        addUser(name: "sshd",
+                uid: 50,
+                group: "sshd",
+                comment: "sshd PrivSep",
+                homeDirectory: "/var/lib/sshd",
+                shell: "/bin/false")
     end
 
     def uninstall
-        super
-
-        runUserDelCommand("-frZ sshd")
+        deleteUser(name: "sshd")
     end
 
 end

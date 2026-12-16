@@ -12,6 +12,7 @@ WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Sddm
 DEPENDENCIES
         @SystemGroups-Main:Sddm>=0.1.0
+        @SystemGroups-Main:Video>=0.1.0
 KERNELDEPENDENCIES
 OPTIONS
 UNIQUEDEPENDENCIES

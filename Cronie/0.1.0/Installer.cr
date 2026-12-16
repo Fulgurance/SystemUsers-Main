@@ -3,13 +3,16 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runUserAddCommand("-c cronie -d /cronie -u20 -g20 -s /bin/bash cronie")
+        addUser(name: "cronie",
+                uid: 20,
+                group: 20,
+                comment: "cronie",
+                homeDirectory: "/cronie",
+                shell: "/bin/bash")
     end
 
     def uninstall
-        super
-
-        runUserDelCommand("-frZ cronie")
+        deleteUser(name: "cronie")
     end
 
 end

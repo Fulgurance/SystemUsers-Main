@@ -3,13 +3,16 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runUserAddCommand("-c \"Unprivileged User\" -d /dev/null -u65534 -g65534 -s /usr/bin/false nobody")
+        addUser(name: "nobody",
+                uid: 65534,
+                group: 65534,
+                comment: "Unprivileged User",
+                homeDirectory: "/dev/null",
+                shell: "/usr/bin/false")
     end
 
     def uninstall
-        super
-
-        runUserDelCommand("-frZ nobody")
+        deleteUser(name: "nobody")
     end
 
 end

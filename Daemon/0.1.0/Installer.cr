@@ -3,13 +3,16 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runUserAddCommand("-c \"Daemon User\" -d /dev/null -u6 -g6 -s /usr/bin/false daemon")
+        addUser(name: "daemon",
+                uid: 6,
+                group: 6,
+                comment: "Daemon User",
+                homeDirectory: "/dev/null",
+                shell: "/usr/bin/false")
     end
 
     def uninstall
-        super
-
-        runUserDelCommand("-frZ daemon")
+        deleteUser(name: "daemon")
     end
 
 end

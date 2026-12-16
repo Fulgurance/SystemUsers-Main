@@ -3,13 +3,16 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runUserAddCommand("-c \"OpenLDAP Daemon Owner\" -d /var/lib/openldap -u 83 -g ldap -s /bin/false ldap")
+        addUser(name: "ldap",
+                uid: 83,
+                group: "ldap",
+                comment: "OpenLDAP Daemon Owner",
+                homeDirectory: "/var/lib/openldap",
+                shell: "/bin/false")
     end
 
     def uninstall
-        super
-
-        runUserDelCommand("-frZ ldap")
+        deleteUser(name: "ldap")
     end
 
 end

@@ -3,13 +3,15 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runUserAddCommand("-c Dnsmasq -u275 -g275 -s /bin/bash dnsmasq")
+        addUser(name: "dnsmasq",
+                uid: 275,
+                group: 275,
+                comment: "Dnsmasq",
+                shell: "/bin/bash")
     end
 
     def uninstall
-        super
-
-        runUserDelCommand("-frZ dnsmasq")
+        deleteUser(name: "dnsmasq")
     end
 
 end

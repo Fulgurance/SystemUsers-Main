@@ -3,13 +3,11 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runUserAddCommand("-g flatpak -u 313 flatpak")
+        addUser(name: "flatpak", uid: 313, group: "flatpak")
     end
 
     def uninstall
-        super
-
-        runUserDelCommand("-frZ flatpak")
+        deleteUser(name: "flatpak")
     end
 
 end

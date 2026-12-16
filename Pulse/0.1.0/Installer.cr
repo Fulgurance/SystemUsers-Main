@@ -3,13 +3,16 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runUserAddCommand("-u171 -g171 -m -d /var/run/pulse -G pulse,audio pulse")
+        addUser(name: "pulse",
+                uid: 171,
+                group: 171,
+                supplementaryGroups: ["pulse", "audio"],
+                homeDirectory: "/var/run/pulse",
+                createHome: true)
     end
 
     def uninstall
-        super
-
-        runUserDelCommand("-frZ pulse")
+        deleteUser(name: "pulse")
     end
 
 end

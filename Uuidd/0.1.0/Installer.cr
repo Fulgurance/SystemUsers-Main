@@ -3,13 +3,16 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runUserAddCommand("-c \"UUID Generation Daemon User\" -d /dev/null -u80 -g80 -s /usr/bin/false uuidd")
+        addUser(name: "uuidd",
+                uid: 80,
+                group: 80,
+                comment: "UUID Generation Daemon User",
+                homeDirectory: "/dev/null",
+                shell: "/usr/bin/false")
     end
 
     def uninstall
-        super
-
-        runUserDelCommand("-frZ uuidd")
+        deleteUser(name: "uuidd")
     end
 
 end

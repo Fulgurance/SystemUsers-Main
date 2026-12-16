@@ -3,13 +3,16 @@ class Target < ISM::VirtualSoftware
     def install
         super
 
-        runUserAddCommand("-c \"PolicyKit Daemon Owner\" -d /etc/polkit-1 -u 27 -g polkitd -s /bin/false polkitd")
+        addUser(name: "polkitd",
+                uid: 27,
+                group: "polkitd",
+                comment: "PolicyKit Daemon Owner",
+                homeDirectory: "/etc/polkit-1",
+                shell: "/bin/false")
     end
 
     def uninstall
-        super
-
-        runUserDelCommand("-frZ polkitd")
+        deleteUser(name: "polkitd")
     end
 
 end
