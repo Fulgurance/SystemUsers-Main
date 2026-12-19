@@ -1,18 +1,10 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::UserSoftware
 
-    def install
-        super
-
-        addUser(name: "uuidd",
-                uid: 80,
-                group: 80,
-                comment: "UUID Generation Daemon User",
-                homeDirectory: "/dev/null",
-                shell: "/usr/bin/false")
-    end
-
-    def uninstall
-        deleteUser(name: "uuidd")
-    end
+    Name = "uuidd"
+    Uid = 80
+    Group = 80
+    Comment = "UUID Generation Daemon User"
+    HomeDirectory = "/dev/null"
+    Shell = "/usr/bin/false"
 
 end

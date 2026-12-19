@@ -1,14 +1,10 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::UserSoftware
 
-    def install
-        super
-
-        addUser(name: "root",
-                uid: 0,
-                group: 0,
-                comment: "root",
-                homeDirectory: "/root",
-                shell: "/bin/bash")
-    end
+    Name = "root"
+    Uid = 0
+    Group = 0
+    Comment = "root"
+    HomeDirectory = "/root"
+    Shell = "/bin/bash"
 
 end

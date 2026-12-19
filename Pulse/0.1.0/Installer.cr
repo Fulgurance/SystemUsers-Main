@@ -1,18 +1,10 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::UserSoftware
 
-    def install
-        super
-
-        addUser(name: "pulse",
-                uid: 171,
-                group: 171,
-                supplementaryGroups: ["pulse", "audio"],
-                homeDirectory: "/var/run/pulse",
-                createHome: true)
-    end
-
-    def uninstall
-        deleteUser(name: "pulse")
-    end
+    Name = "pulse"
+    Uid = 171
+    Group = 171
+    SupplementaryGroups = ["pulse", "audio"]
+    HomeDirectory = "/var/run/pulse"
+    CreateHome = true
 
 end

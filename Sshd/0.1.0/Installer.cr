@@ -1,18 +1,10 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::UserSoftware
 
-    def install
-        super
-
-        addUser(name: "sshd",
-                uid: 50,
-                group: "sshd",
-                comment: "sshd PrivSep",
-                homeDirectory: "/var/lib/sshd",
-                shell: "/bin/false")
-    end
-
-    def uninstall
-        deleteUser(name: "sshd")
-    end
+    Name = "sshd"
+    Uid = 50
+    Group = "sshd"
+    Comment = "sshd PrivSep"
+    HomeDirectory = "/var/lib/sshd"
+    Shell = "/bin/false"
 
 end

@@ -1,16 +1,8 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::UserSoftware
 
-    def install
-        super
-
-        addUser(name: "ntp",
-                uid: 123,
-                group: 123,
-                createHome: false)
-    end
-
-    def uninstall
-        deleteUser(name: "ntp")
-    end
+    Name = "ntp"
+    Uid = 123
+    Group = 123
+    CreateHome = false
 
 end

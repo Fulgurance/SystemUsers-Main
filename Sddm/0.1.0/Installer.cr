@@ -1,18 +1,10 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::UserSoftware
 
-    def install
-        super
-
-        addUser(name: "sddm",
-                uid: 219,
-                group: 219,
-                supplementaryGroups: ["video"],
-                homeDirectory: "/var/lib/sddm",
-                createHome: true)
-    end
-
-    def uninstall
-        deleteUser(name: "sddm")
-    end
+    Name = "sddm"
+    Uid = 219
+    Group = 219
+    SupplementaryGroups = ["video"]
+    HomeDirectory = "/var/lib/sddm"
+    CreateHome = true
 
 end

@@ -1,18 +1,10 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::UserSoftware
 
-    def install
-        super
-
-        addUser(name: "nobody",
-                uid: 65534,
-                group: 65534,
-                comment: "Unprivileged User",
-                homeDirectory: "/dev/null",
-                shell: "/usr/bin/false")
-    end
-
-    def uninstall
-        deleteUser(name: "nobody")
-    end
+    Name = "nobody"
+    Uid = 65534
+    Group = 65534
+    Comment = "Unprivileged User"
+    HomeDirectory = "/dev/null"
+    Shell = "/usr/bin/false"
 
 end

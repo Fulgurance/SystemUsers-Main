@@ -1,17 +1,9 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::UserSoftware
 
-    def install
-        super
-
-        addUser(name: "dnsmasq",
-                uid: 275,
-                group: 275,
-                comment: "Dnsmasq",
-                shell: "/bin/bash")
-    end
-
-    def uninstall
-        deleteUser(name: "dnsmasq")
-    end
+    Name = "dnsmasq"
+    Uid = 275
+    Group = 275
+    Comment = "Dnsmasq"
+    Shell = "/bin/bash"
 
 end

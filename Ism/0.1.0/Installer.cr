@@ -1,16 +1,12 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::UserSoftware
 
-    def install
-        super
-
-        addUser(name: "ism",
-                uid: securityId.to_u32,
-                group: securityId.to_u32,
-                comment: "Special user for system management",
-                homeDirectory: "/var/lib/ism",
-                shell: "/bin/bash",
-                createHome: true,
-                system: true)
-    end
+    Name = "ism"
+    Uid = SecurityId
+    Group = SecurityId
+    Comment = "Special user for system management"
+    HomeDirectory = "/var/lib/ism"
+    Shell = "/bin/bash"
+    CreateHome = true
+    System = true
 
 end

@@ -1,18 +1,10 @@
-class Target < ISM::VirtualSoftware
+class Target < ISM::UserSoftware
 
-    def install
-        super
-
-        addUser(name: "messagebus",
-                uid: 18,
-                group: 18,
-                comment: "D-Bus Message Daemon User",
-                homeDirectory: "/run/dbus",
-                shell: "/usr/bin/false")
-    end
-
-    def uninstall
-        deleteUser(name: "messagebus")
-    end
+    Name = "messagebus"
+    Uid = 18
+    Group = 18
+    Comment = "D-Bus Message Daemon User"
+    HomeDirectory = "/run/dbus"
+    Shell = "/usr/bin/false"
 
 end
