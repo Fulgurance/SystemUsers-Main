@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Flatpak
 DEPENDENCIES
-        @SystemGroups-Main:Flatpak>=0.1.0
+    @SystemGroups-Main:Flatpak>=0.1.0
 USERS
     name: flatpak
     uid: 313

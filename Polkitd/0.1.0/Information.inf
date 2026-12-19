@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Polkitd
 DEPENDENCIES
-        @SystemGroups-Main:Polkitd>=0.1.0
+    @SystemGroups-Main:Polkitd>=0.1.0
 USERS
     name: polkitd
     uid: 27

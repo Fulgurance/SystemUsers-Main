@@ -11,8 +11,8 @@ DESCRIPTION
 WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Pulse
 DEPENDENCIES
-        @SystemGroups-Main:Pulse>=0.1.0
-        @SystemGroups-Main:Audio>=0.1.0
+    @SystemGroups-Main:Pulse>=0.1.0
+    @SystemGroups-Main:Audio>=0.1.0
 USERS
     name: pulse
     uid: 171

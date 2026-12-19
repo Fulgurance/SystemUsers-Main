@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Root
 DEPENDENCIES
-        @SystemGroups-Main:Root>=0.1.0
+    @SystemGroups-Main:Root>=0.1.0
 USERS
     name: root
     uid: 0

@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Postgres
 DEPENDENCIES
-        @SystemGroups-Main:Postgres>=0.1.0
+    @SystemGroups-Main:Postgres>=0.1.0
 USERS
     name: postgres
     uid: 41

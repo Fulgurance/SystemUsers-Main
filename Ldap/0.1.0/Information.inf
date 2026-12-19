@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Ldap
 DEPENDENCIES
-        @SystemGroups-Main:Ldap>=0.1.0
+    @SystemGroups-Main:Ldap>=0.1.0
 USERS
     name: ldap
     uid: 83
