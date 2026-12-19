@@ -12,8 +12,10 @@ WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Polkitd
 DEPENDENCIES
         @SystemGroups-Main:Polkitd>=0.1.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
+USERS
+    name: polkitd
+    uid: 27
+    group: polkitd
+    comment: PolicyKit Daemon Owner
+    homeDirectory: /etc/polkit-1
+    shell: /bin/false

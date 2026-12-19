@@ -12,8 +12,8 @@ WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Ntp
 DEPENDENCIES
         @SystemGroups-Main:Ntp>=0.1.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
+USERS
+    name: ntp
+    uid: 123
+    group: 123
+    createHome: false

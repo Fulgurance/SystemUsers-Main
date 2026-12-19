@@ -13,8 +13,11 @@ WEBSITE
 DEPENDENCIES
         @SystemGroups-Main:Sddm>=0.1.0
         @SystemGroups-Main:Video>=0.1.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
+USERS
+    name: sddm
+    uid: 219
+    group: 219
+    supplementaryGroups:
+        video
+    homeDirectory: /var/lib/sddm
+    createHome: true

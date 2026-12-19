@@ -12,8 +12,12 @@ WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Ism
 DEPENDENCIES
         @SystemGroups-Main:Ism>=0.1.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
+USERS
+    name: ism
+    uid: securityId
+    group: securityId
+    comment: Special user for system management
+    homeDirectory: /var/lib/ism
+    shell: /bin/bash
+    createHome: true
+    system: true

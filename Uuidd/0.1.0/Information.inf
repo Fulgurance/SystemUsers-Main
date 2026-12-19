@@ -13,8 +13,10 @@ WEBSITE
 DEPENDENCIES
         @SystemBase-Main:SystemBase>=0.2.0(Pass2)
         @SystemGroups-Main:Uuidd>=0.1.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
+USERS
+    name: uuidd
+    uid: 80
+    group: 80
+    comment: UUID Generation Daemon User
+    homeDirectory: /dev/null
+    shell: /usr/bin/false

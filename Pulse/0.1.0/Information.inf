@@ -13,8 +13,12 @@ WEBSITE
 DEPENDENCIES
         @SystemGroups-Main:Pulse>=0.1.0
         @SystemGroups-Main:Audio>=0.1.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
+USERS
+    name: pulse
+    uid: 171
+    group: 171
+    supplementaryGroups:
+        pulse
+        audio
+    homeDirectory: /var/run/pulse
+    createHome: true

@@ -13,8 +13,10 @@ WEBSITE
 DEPENDENCIES
         @SystemBase-Main:SystemBase>=0.2.0(Pass2)
         @SystemGroups-Main:Messagebus>=0.1.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
+USERS
+    name: messagebus
+    uid: 18
+    group: 18
+    comment: D-Bus Message Daemon User
+    homeDirectory: /run/dbus
+    shell: /usr/bin/false

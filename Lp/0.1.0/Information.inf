@@ -12,8 +12,10 @@ WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Lp
 DEPENDENCIES
         @SystemGroups-Main:Lp>=0.1.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
+USERS
+    name: lp
+    uid: 9
+    group: lp
+    comment: Print Service User
+    homeDirectory: /var/spool/cups
+    shell: /bin/false

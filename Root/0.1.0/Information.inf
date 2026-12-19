@@ -12,8 +12,10 @@ WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Root
 DEPENDENCIES
         @SystemGroups-Main:Root>=0.1.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
+USERS
+    name: root
+    uid: 0
+    group: 0
+    comment: root
+    homeDirectory: /root
+    shell: /bin/bash

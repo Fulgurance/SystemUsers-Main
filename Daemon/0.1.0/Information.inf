@@ -13,8 +13,10 @@ WEBSITE
 DEPENDENCIES
         @SystemBase-Main:SystemBase>=0.2.0(Pass2)
         @SystemGroups-Main:Daemon>=0.1.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
+USERS
+    name: daemon
+    uid: 6
+    group: 6
+    comment: Daemon User
+    homeDirectory: /dev/null
+    shell: /usr/bin/false

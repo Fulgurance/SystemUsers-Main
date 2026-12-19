@@ -12,8 +12,9 @@ WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Dnsmasq
 DEPENDENCIES
         @SystemGroups-Main:Dnsmasq>=0.1.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
+USERS
+    name: dnsmasq
+    uid: 275
+    group: 275
+    comment: Dnsmasq
+    shell: /bin/bash

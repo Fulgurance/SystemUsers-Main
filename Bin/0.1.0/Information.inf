@@ -13,8 +13,10 @@ WEBSITE
 DEPENDENCIES
         @SystemGroups-Main:Bin>=0.1.0
         @SystemGroups-Main:Daemon>=0.1.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
+USERS
+    name: bin
+    uid: 1
+    group: 1
+    comment: bin
+    homeDirectory: /dev/null
+    shell: /usr/bin/false

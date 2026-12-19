@@ -12,8 +12,10 @@ WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Ldap
 DEPENDENCIES
         @SystemGroups-Main:Ldap>=0.1.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
+USERS
+    name: ldap
+    uid: 83
+    group: ldap
+    comment: OpenLDAP Daemon Owner
+    homeDirectory: /var/lib/openldap
+    shell: /bin/false
