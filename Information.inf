@@ -1,0 +1,6 @@
+NAME
+    SystemUsers-Main
+DESCRIPTION
+    System account definitions for running services with dedicated user identities.
+TYPE
+    Software

@@ -1,5 +1,3 @@
-PORT
-    SystemUsers-Main
 NAME
     Sddm
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Virtual installer to add sddm system user
+    Creates the sddm system account with its assigned user ID, primary group and login shell.
 WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Sddm
 DEPENDENCIES
