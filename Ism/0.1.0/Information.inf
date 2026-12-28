@@ -5,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Creates the ism system account with its assigned user ID, primary group and login shell.
+    Creates the ism system account with its assigned user ID, primary group and non-interactive shell.
 WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Ism
 DEPENDENCIES
@@ -16,6 +16,6 @@ USERS
     group: securityId
     comment: Special user for system management
     homeDirectory: /var/lib/ism
-    shell: /bin/bash
+    shell: /usr/bin/false
     createHome: true
     system: true
