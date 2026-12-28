@@ -10,6 +10,7 @@ WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Bin
 DEPENDENCIES
     @SystemGroups-Main:Bin>=0.1.0
+
     @SystemGroups-Main:Daemon>=0.1.0
 USERS
     name: bin
