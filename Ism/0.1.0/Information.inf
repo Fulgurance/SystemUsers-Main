@@ -5,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Creates the non-interactive ism account. Reserve 13 exclusive subordinate user and group IDs for isolated builds in /etc/subuid and /etc/subgid.
+    Creates the non-interactive ism account. Reserve 14 exclusive subordinate user and group IDs for isolated builds and storage inspection in /etc/subuid and /etc/subgid.
 WEBSITE
     https://github.com/Fulgurance/SystemUsers-Main/tree/master/Ism
 DEPENDENCIES
